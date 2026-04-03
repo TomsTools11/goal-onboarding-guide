@@ -1,0 +1,7 @@
+[build]
+  publish = "."
+
+[[redirects]]
+  from = "/*"
+  to = "/GOAL_Client_Onboarding_Playbook.html"
+  status = 200
